@@ -1,0 +1,1 @@
+# manual_roi_cut_parts.py
